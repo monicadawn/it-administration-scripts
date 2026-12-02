@@ -7,6 +7,9 @@ PowerShell examples for Windows diagnostics and endpoint administration. These e
 - `Diagnostics/Get-WindowsSystemDiagnostics.ps1`: Collect selected Windows events for troubleshooting.
 - `Endpoint_Management/Get-BrowserExtensions.ps1`: List Chrome and Edge extension manifests for the current user.
 - `Endpoint_Management/Get-LocalAdministratorMembers.ps1`: List members of the built-in Administrators group without changing membership.
+- `Endpoint_Management/Find-Files.ps1`: Search an explicitly selected folder for matching files.
+- `Endpoint_Management/Rename-ComputerFromSerial.ps1`: Preview a serial-based computer name and optionally apply it with confirmation.
+- `Diagnostics/Test-WebServiceConnectivity.ps1`: Resolve a supplied hostname and test a TCP port.
 
 Each script starts with notes on its purpose, requirements, effects, and an example. Run them on Windows in PowerShell 5.1 or later. Some information may require an elevated session.
 
