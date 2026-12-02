@@ -2,6 +2,10 @@
 
 PowerShell examples for Windows diagnostics and endpoint administration. These examples are based on practical IT troubleshooting tasks and are written to avoid organization-specific settings.
 
+## Quick start: everyday Exchange tasks
+
+[Simple Exchange scripts](Microsoft365/Simple/README.md): connect to your account, add an email alias, or give user 1, user 2, user 3 and others mailbox access. Edit the example emails in a private copy, connect once, then run the task you need.
+
 ## Scripts
 
 - `Diagnostics/Get-WindowsSystemDiagnostics.ps1`: Collect selected Windows events for troubleshooting.

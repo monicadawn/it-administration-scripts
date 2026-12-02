@@ -2,6 +2,10 @@
 
 These PowerShell examples require the ExchangeOnlineManagement module, an authenticated Exchange Online session, and an appropriately authorized administrator. Use fictional values when sharing examples. The preview examples below do not store credentials or automatically select every mailbox.
 
+## Simple everyday tasks
+
+Start with [these three short scripts](Simple/README.md) to connect to Exchange, add one alias, or grant Full Access and Send As to a list of users for one mailbox. They use editable example emails and apply changes immediately.
+
 ## Original workflows, sanitized copies
 
 These three files preserve the source scripts' commands and behavior. Identifying values were replaced with fictional examples, and notes were added at the beginning. They apply changes immediately, unlike the separate preview examples below.
