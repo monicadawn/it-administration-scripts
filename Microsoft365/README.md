@@ -1,6 +1,16 @@
 # Exchange Online mailbox examples
 
-These PowerShell examples require the ExchangeOnlineManagement module, an authenticated Exchange Online session, and an appropriately authorized administrator. Use fictional values when sharing examples. Neither script stores credentials or automatically selects every mailbox.
+These PowerShell examples require the ExchangeOnlineManagement module, an authenticated Exchange Online session, and an appropriately authorized administrator. Use fictional values when sharing examples. The preview examples below do not store credentials or automatically select every mailbox.
+
+## Original workflows, sanitized copies
+
+These three files preserve the source scripts' commands and behavior. Identifying values were replaced with fictional examples, and notes were added at the beginning. They apply changes immediately, unlike the separate preview examples below.
+
+- [Set-EXOMailboxDelegates.ps1](Set-EXOMailboxDelegates.ps1): Edit the mailbox and delegate arrays. Grants missing Full Access and Send As for every listed combination, with the original permission checks and automapping enabled.
+- [Add_Safe_Senders.ps1](Add_Safe_Senders.ps1): Replace the fictional domains. Updates all mailboxes returned by the original query. Review the tenant-wide scope before running.
+- [Clear_Outlook_signatures.ps1](Clear_Outlook_signatures.ps1): Attempts a signature backup, removes local signatures and default signature registry values, and force-closes Outlook. Make a separate verified backup first because the original script suppresses copy errors.
+
+Keep populated private copies, signature backups and account-specific output outside this public repository. These copies were reviewed as text, not executed in Windows or Exchange here.
 
 ## Connect
 
