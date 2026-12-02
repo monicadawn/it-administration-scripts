@@ -12,6 +12,12 @@ PowerShell examples for Windows diagnostics and endpoint administration. These e
 - `Endpoint_Management/Rename-ComputerFromSerial.ps1`: Preview a serial-based computer name and optionally apply it with confirmation.
 - `Diagnostics/Test-WebServiceConnectivity.ps1`: Resolve a supplied hostname and test a TCP port.
 
+- `Microsoft365/Grant-MailboxDelegation.ps1`: Preview or grant Full Access and Send As to one delegate.
+- `Microsoft365/Add-MailboxSafeSender.ps1`: Preview or add trusted senders to one mailbox.
+- `Microsoft365/Get-EntraUserSummary.ps1`: Read selected properties for one Entra user.
+- `Endpoint_Management/Get-TeamsCacheSummary.ps1`: Read Teams cache locations and approximate sizes.
+- [Exchange Online setup and safety notes](Microsoft365/README.md).
+
 Each script starts with notes on its purpose, requirements, effects, and an example. Run them on Windows in PowerShell 5.1 or later. Some information may require an elevated session.
 
 Review scripts and test on a non-production device before broader use. Diagnostic output can contain computer names, accounts, or other sensitive information. Review it before sharing. No credentials or tenant-specific values are required by these examples.
