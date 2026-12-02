@@ -6,6 +6,10 @@ PowerShell examples for Windows diagnostics and endpoint administration. These e
 
 [Simple Exchange scripts](Microsoft365/Simple/README.md): connect to your account, add an email alias, or give user 1, user 2, user 3 and others mailbox access. Edit the example emails in a private copy, connect once, then run the task you need.
 
+## Teams presence reporting
+
+[Teams presence setup and reporting](Microsoft365/Teams-Presence/README.md) documents Entra permissions, Azure collection and the original weekly report. Includes [manual Cloud Shell downloads](Microsoft365/Teams-Presence/DOWNLOAD.md) for raw detail and Excel reports when email delivery fails.
+
 ## Scripts
 
 - `Diagnostics/Get-WindowsSystemDiagnostics.ps1`: Collect selected Windows events for troubleshooting.

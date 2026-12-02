@@ -1,0 +1,9 @@
+# Keep operational data and generated reports out of the public project.
+*.json
+*.csv
+*.xlsx
+*.tar.gz
+*.zip
+*.log
+.env
+*.local.*
