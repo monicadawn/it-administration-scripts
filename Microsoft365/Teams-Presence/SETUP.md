@@ -2,6 +2,10 @@
 
 Notes: Reconstructed from the original workflow history and recovered report script. These steps describe the required components, but the collector must be implemented and tested in your Azure environment. No production settings are changed by reading this guide.
 
+## Confirmed original outcome
+
+The project owner confirms successful Azure execution, successful retrieval using the Cloud Shell pull script, and combining the retrieved information into a report. Email delivery did not work, so manual retrieval is the documented working path. The public copies retain generic configuration and have not been independently rerun during publication. The combined reporting outcome does not mean all integration steps are automated by the included weekly script.
+
 ## 1. Choose the scope
 
 Use an Entra group containing the approved users. Record its object ID privately as GROUP_ID. Decide whether nested groups should be expanded. Exclude service accounts and guests if they are outside the intended scope. Confirm the necessary Microsoft 365 and Azure services are available in your environment.

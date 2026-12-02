@@ -13,7 +13,7 @@ Email delivery did not work in the original setup. Manual download through Azure
 
 ## What is included and what is not
 
-The source history records successful presence collection and report generation. These public copies have not been tested against a live Azure tenant. The exact original Logic App definition was not recovered, so this is a reconstruction guide, not a one-click deployment template. No live status dashboard is included.
+The project owner confirms that the original Azure workflow and Cloud Shell pull script ran successfully, and that the retrieved information was combined into a successful report. Email delivery was the part that did not work. The sanitized public copies have not been independently rerun against a live tenant during publication. The exact original Logic App definition was not recovered, so this is a reconstruction guide, not a one-click deployment template. No live status dashboard is included.
 
 The weekly script produces Weekly, Daily, Coverage and Method worksheets. It reads existing snapshots; it does not collect presence, retrieve Teams usage counts, integrate ActivTrak, exclude PTO, create monthly reports, or send email.
 

@@ -2,6 +2,8 @@
 
 Notes: Use this method when email delivery fails or you need the underlying records. It reads existing blobs and downloads private copies. It does not delete Azure data, run the collector, or generate a report.
 
+The project owner successfully used the original pull script to retrieve the details and combined the information into a report. This is the confirmed manual retrieval workflow used when email delivery did not work. The public script replaces private configuration with a placeholder.
+
 ## 1. Open Bash Cloud Shell
 
 Sign in to https://portal.azure.com and open Cloud Shell. Select Bash, not PowerShell. Cloud Shell normally signs Azure CLI in with your account. Check the selected context:
