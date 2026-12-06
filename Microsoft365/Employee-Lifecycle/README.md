@@ -23,3 +23,14 @@ See checklist.csv for the initial task template. No provisioning or deprovisioni
 - [Deployment questions](deployment-questions.md): private organization configuration decisions.
 
 No account writes, live connectors or tenant testing are included in this starter. Tests have not yet been executed. Start with manual approvals and task tracking.
+
+## Configured workflow
+
+HR and department managers submit Microsoft Lists requests; HR and IT approve; department templates allow approved individual overrides; IT tasks route to the existing help desk. Departing mailboxes are preserved and reviewed before conversion. Approved routine actions are the target for future execution.
+
+- [Employee intake](employee-intake.md): onboarding/offboarding fields and approval process.
+- [Mailbox delegation](mailbox-delegation.md): Full Access, Send As, Send on Behalf and AutoMapping; Exchange connection requirements.
+- [Mailbox list schema](mailbox-list-schema.csv): child list fields.
+- [Help desk integration](helpdesk-integration.md): task routing and deduplication.
+- [Onboarding example](employee-request.example.json), [offboarding example](offboarding-request.example.json), [configuration](configuration.example.json): fictional records.
+- [Employee preview](preview_employee.py): review-only plan. Run `python preview_employee.py employee-request.example.json configuration.example.json` or substitute `offboarding-request.example.json`. Five tests in test_preview_employee.py, not yet run. No tenant writes or live connectors.
