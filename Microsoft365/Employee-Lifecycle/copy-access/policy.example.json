@@ -1,0 +1,16 @@
+{
+  "allowedGroupKeys": [
+    "base",
+    "claims"
+  ],
+  "allowedLicenseProfiles": [
+    "standard",
+    "frontline"
+  ],
+  "allowedMailboxRights": {
+    "claims@example.invalid": [
+      "fullAccess",
+      "sendAs"
+    ]
+  }
+}
