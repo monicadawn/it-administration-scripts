@@ -44,3 +44,8 @@ See [Microsoft's recipient permissions guidance](https://learn.microsoft.com/en-
 See [Microsoft's safe sender documentation](https://learn.microsoft.com/en-us/powershell/module/exchangepowershell/set-mailboxjunkemailconfiguration).
 
 Test in a non-production tenant or with test mailboxes first. The scripts have not been tested in a live Exchange tenant.
+
+## New operations projects
+
+- [Service Health Outage Assistant](Service-Health/README.md): read-only tenant incident collection, change detection and notification setup.
+- [Employee Lifecycle](Employee-Lifecycle/README.md): approval-first onboarding, role change and offboarding design.
