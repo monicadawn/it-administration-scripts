@@ -24,3 +24,7 @@ Its original categories are Away, Inactive, Other and Unknown. Other includes Of
 All public configuration uses placeholders. Keep populated copies outside the public checkout. Do not commit employee names, real object IDs, tenant configuration, raw snapshots, generated reports, credentials, or signed download URLs. Restrict Azure data access to authorized people and define a retention period appropriate to your organization.
 
 Downloaded data remains private even when the scripts used to retrieve it are public.
+
+## Reporting v2 extension
+
+See [weekly and rolling reporting](v2/README.md) for the local coverage summary prototype, approved full-day leave exclusions, scheduling and secure report retrieval. The original scripts remain unchanged.
