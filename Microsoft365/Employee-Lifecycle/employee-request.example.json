@@ -1,0 +1,43 @@
+{
+  "requestId": "DEMO-200",
+  "requestType": "Onboarding",
+  "employee": {
+    "employeeId": "DEMO-42",
+    "firstName": "Example",
+    "lastName": "Employee",
+    "displayName": "Example Employee",
+    "jobTitle": "Claims Specialist",
+    "department": "Claims",
+    "managerUpn": "manager@example.invalid",
+    "userPrincipalName": "employee@example.invalid",
+    "usageLocation": "US",
+    "targetObjectId": null
+  },
+  "effectiveUtc": "2027-01-04T14:00:00Z",
+  "roleTemplate": "claims",
+  "overrides": {
+    "addGroups": [],
+    "removeGroups": [],
+    "licenseProfile": null
+  },
+  "mailboxes": [
+    {
+      "mailbox": "claims@example.invalid",
+      "fullAccess": true,
+      "sendAs": true,
+      "sendOnBehalf": false,
+      "autoMapping": true
+    },
+    {
+      "mailbox": "payments@example.invalid",
+      "fullAccess": true,
+      "sendAs": false,
+      "sendOnBehalf": false,
+      "autoMapping": true
+    }
+  ],
+  "equipment": [
+    "Laptop",
+    "Dock"
+  ]
+}
