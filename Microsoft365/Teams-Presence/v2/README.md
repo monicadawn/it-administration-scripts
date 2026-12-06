@@ -19,3 +19,7 @@ See automation.md for scheduling and retrieval, and calendars.md for approved le
 - [Teams report library](teams-report-library.md): manager request list, Power Automate orchestration, calendar export and secure SharePoint delivery.
 
 These new scripts have not been executed in Azure. Missing source weeks and missing employee/day rows remain limitations. The original collector and weekly generator are unchanged.
+
+## Power Automate deployment and email
+
+See [deployment guide](power-automate/README.md), [date expressions](power-automate/expressions.md), [email delivery](power-automate/email-delivery.md) and [acceptance tests](power-automate/test-plan.md). Separate generation from delivery using a private queue. These are manual build guides, not deployed flows.
