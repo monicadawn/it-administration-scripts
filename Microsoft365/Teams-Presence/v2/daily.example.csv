@@ -1,0 +1,4 @@
+EmployeeId,DateCentral,AwayMinutes,InactiveMinutes,OtherMinutes,UnknownMinutes
+DEMO-01,2026-12-23,30,20,400,330
+DEMO-01,2026-12-24,0,0,0,780
+DEMO-01,2026-12-25,0,0,0,780
