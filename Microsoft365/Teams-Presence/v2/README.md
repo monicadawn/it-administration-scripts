@@ -11,3 +11,11 @@ Use --mode rolling90 for 90 calendar days ending on the specified date (inclusiv
 Approved full-day PTO and company holidays exclude entire existing daily rows, without double counting overlaps. Partial days, changing schedules and historical roster reconciliation require a future interval-level implementation. Other includes Offline; never treat it as active work. Keep individual records private; use aggregate coverage for operational planning, not employee rankings or disciplinary decisions.
 
 See automation.md for scheduling and retrieval, and calendars.md for approved leave integration. The existing Excel generator is unchanged.
+
+## Azure Excel extension
+
+- [Build-Presence-Window.ps1](Build-Presence-Window.ps1): managed identity runbook for weekly, rolling90 and custom windows from existing weekly workbooks; reads full-day leave CSVs from private report-config container and saves unique Excel reports with Summary, Daily and Quality tabs.
+- [Get-Presence-Report.sh](Get-Presence-Report.sh): downloads one completed workbook by exact blob path.
+- [Teams report library](teams-report-library.md): manager request list, Power Automate orchestration, calendar export and secure SharePoint delivery.
+
+These new scripts have not been executed in Azure. Missing source weeks and missing employee/day rows remain limitations. The original collector and weekly generator are unchanged.
