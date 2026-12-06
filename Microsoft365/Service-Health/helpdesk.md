@@ -1,0 +1,3 @@
+# Correlate tickets with service incidents
+
+Match an open ticket's service/category to an unresolved Microsoft incident and compare reported symptoms and timing. Suggest related incident IDs to technicians; require human confirmation before linking. Keep the original ticket and requester. Create a parent incident record with incident ID, affected service, status, owner and last update. On Microsoft resolution, request employee verification, and reopen or continue investigation if the symptom persists. Do not broadcast tenant-only incident details externally. A local device, ISP or identity issue can resemble a cloud outage. No live ticket connector implemented.
