@@ -34,3 +34,7 @@ HR and department managers submit Microsoft Lists requests; HR and IT approve; d
 - [Help desk integration](helpdesk-integration.md): task routing and deduplication.
 - [Onboarding example](employee-request.example.json), [offboarding example](offboarding-request.example.json), [configuration](configuration.example.json): fictional records.
 - [Employee preview](preview_employee.py): review-only plan. Run `python preview_employee.py employee-request.example.json configuration.example.json` or substitute `offboarding-request.example.json`. Five tests in test_preview_employee.py, not yet run. No tenant writes or live connectors.
+
+## Copy Employee Access
+
+[Copy access module](copy-access/README.md) provides a local review-only comparator, approved catalog, fictional reference inventory, unit tests, read-only Graph/Exchange discovery guide and Microsoft Lists approval workflow. Candidates default unselected; privileged and inherited access are excluded. No live discovery or grants implemented.
