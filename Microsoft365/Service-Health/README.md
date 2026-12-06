@@ -9,3 +9,7 @@ Install Microsoft.Graph.Authentication and Microsoft.Graph.Devices.ServiceAnnoun
 See deployment.md for alerting and helpdesk.md for incident correlation. The local Python comparison is a reference implementation; the Power Automate flow reproduces its logic, not a deployed integration. Microsoft incident feeds may lag; no alert does not guarantee service health.
 
 Official documentation: https://learn.microsoft.com/en-us/graph/api/serviceannouncement-list-issues?view=graph-rest-1.0
+
+## Employee pop-up notifications
+
+See [notifications](notifications/README.md) for interactive Windows popups, Teams cards, approved audience targeting, expiry, duplicate suppression and deployment/testing instructions. Windows popup and Teams routes are not live-tested or guaranteed delivery.
