@@ -1,0 +1,20 @@
+{
+  "requestId": "DEMO-201",
+  "requestType": "Offboarding",
+  "employee": {
+    "employeeId": "DEMO-42",
+    "displayName": "Example Employee",
+    "targetObjectId": "00000000-0000-4000-8000-000000000042"
+  },
+  "effectiveUtc": "2027-02-05T23:00:00Z",
+  "preservation": "PreserveAndReview",
+  "successorUpn": "manager@example.invalid",
+  "mailboxRemovals": [
+    {
+      "mailbox": "claims@example.invalid",
+      "fullAccess": true,
+      "sendAs": true,
+      "sendOnBehalf": false
+    }
+  ]
+}
