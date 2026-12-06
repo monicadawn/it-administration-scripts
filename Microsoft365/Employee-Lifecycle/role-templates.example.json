@@ -1,0 +1,36 @@
+{
+  "templates": {
+    "general": {
+      "groups": [
+        "DEMO-BASE"
+      ],
+      "licenseProfile": "DEMO-BASIC",
+      "equipment": [
+        "Laptop",
+        "Dock"
+      ],
+      "owners": {
+        "IT": "IT-QUEUE",
+        "HR": "HR-QUEUE",
+        "Manager": "MANAGER-QUEUE"
+      }
+    },
+    "finance": {
+      "groups": [
+        "DEMO-BASE",
+        "DEMO-FINANCE"
+      ],
+      "licenseProfile": "DEMO-BASIC",
+      "equipment": [
+        "Laptop",
+        "Dock",
+        "Monitor"
+      ],
+      "owners": {
+        "IT": "IT-QUEUE",
+        "HR": "HR-QUEUE",
+        "Manager": "MANAGER-QUEUE"
+      }
+    }
+  }
+}
