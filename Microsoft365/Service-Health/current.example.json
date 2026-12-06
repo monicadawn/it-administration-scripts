@@ -1,0 +1,11 @@
+[
+  {
+    "id": "DEMO-001",
+    "service": "Exchange Online",
+    "title": "Fictional email delivery delay",
+    "status": "serviceDegradation",
+    "classification": "incident",
+    "isResolved": false,
+    "lastModifiedDateTime": "2026-12-06T12:00:00Z"
+  }
+]
