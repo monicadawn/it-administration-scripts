@@ -1,0 +1,24 @@
+{
+  "templates": {
+    "claims": {
+      "groupKeys": [
+        "base",
+        "claims"
+      ],
+      "licenseProfile": "standard"
+    }
+  },
+  "allowedGroupKeys": [
+    "base",
+    "claims",
+    "finance"
+  ],
+  "allowedLicenseProfiles": [
+    "standard",
+    "frontline"
+  ],
+  "allowedMailboxes": [
+    "claims@example.invalid",
+    "payments@example.invalid"
+  ]
+}

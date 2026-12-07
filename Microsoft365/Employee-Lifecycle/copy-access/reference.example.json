@@ -1,0 +1,63 @@
+{
+  "referenceId": "DEMO-REFERENCE",
+  "groups": [
+    {
+      "key": "base",
+      "membership": "Direct",
+      "kind": "Security",
+      "roleAssignable": false,
+      "dynamic": false,
+      "synced": false,
+      "privileged": false
+    },
+    {
+      "key": "claims",
+      "membership": "Direct",
+      "kind": "Microsoft365",
+      "roleAssignable": false,
+      "dynamic": false,
+      "synced": false,
+      "privileged": false
+    },
+    {
+      "key": "admin",
+      "membership": "Direct",
+      "kind": "Security",
+      "roleAssignable": true,
+      "dynamic": false,
+      "synced": false,
+      "privileged": true
+    }
+  ],
+  "licenses": [
+    {
+      "key": "standard",
+      "assignment": "Direct"
+    },
+    {
+      "key": "frontline",
+      "assignment": "Group"
+    }
+  ],
+  "mailboxes": [
+    {
+      "key": "claims@example.invalid",
+      "assignment": "Direct",
+      "sharedMailbox": true,
+      "sensitive": false,
+      "fullAccess": true,
+      "sendAs": true,
+      "sendOnBehalf": false
+    },
+    {
+      "key": "payroll@example.invalid",
+      "assignment": "Direct",
+      "sharedMailbox": true,
+      "sensitive": true,
+      "fullAccess": true
+    }
+  ],
+  "directoryRoles": [
+    "DEMO-ADMIN-ROLE"
+  ]
+}

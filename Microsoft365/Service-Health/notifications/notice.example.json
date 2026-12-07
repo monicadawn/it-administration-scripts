@@ -1,0 +1,8 @@
+{
+  "eventId": "DEMO-001-v1",
+  "service": "Microsoft Teams",
+  "status": "Investigating",
+  "message": "Fictional example: some users may have difficulty joining meetings.",
+  "action": "IT is investigating. Use your approved alternative meeting method if needed.",
+  "expiresUtc": "2099-01-01T00:00:00Z"
+}

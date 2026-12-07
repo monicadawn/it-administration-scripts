@@ -1,0 +1,9 @@
+List,Column,Type,Notes
+MailboxRequests,RequestId,Text,Parent request
+MailboxRequests,MailboxAddress,Text,Approved catalog address
+MailboxRequests,FullAccess,YesNo,Open mailbox
+MailboxRequests,SendAs,YesNo,Send as mailbox
+MailboxRequests,SendOnBehalf,YesNo,Send on behalf
+MailboxRequests,AutoMapping,YesNo,Direct full access only
+MailboxRequests,Operation,Choice,Grant or Remove
+MailboxRequests,ApprovedRevision,Text,Approved payload version

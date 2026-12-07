@@ -1,0 +1,10 @@
+Phase,Task,Owner,ApprovalRequired
+Onboarding,Confirm start date and role,HR,Yes
+Onboarding,Review license and access plan,IT,Yes
+Onboarding,Prepare device,IT,No
+Role change,Review access differences,Manager,Yes
+Offboarding,Confirm effective time,HR,Yes
+Offboarding,Review preservation obligations,Compliance,Yes
+Offboarding,Block sign-in and revoke sessions,IT,Yes
+Offboarding,Transfer approved access,IT,Yes
+Offboarding,Review license removal,IT,Yes

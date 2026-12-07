@@ -1,0 +1,25 @@
+List,Column,Type,Notes
+LifecycleRequests,RequestId,Text,Unique immutable
+LifecycleRequests,EmployeeId,Text,Stable HR identifier
+LifecycleRequests,EmployeeName,Text,Restricted
+LifecycleRequests,TargetObjectId,Text,Verified Entra ID for existing users
+LifecycleRequests,RequestType,Choice,Onboarding or RoleChange or Offboarding
+LifecycleRequests,EffectiveUtc,DateTime,Convert explicit local time to UTC
+LifecycleRequests,Department,Text,Approved department
+LifecycleRequests,RoleTemplate,Text,Approved template key
+LifecycleRequests,Manager,Person,Verified
+LifecycleRequests,Status,Choice,Draft Submitted Approved Rejected Scheduled InProgress NeedsReview Complete
+LifecycleRequests,ApprovalId,Text,Approval reference
+LifecycleRequests,ApprovedVersion,Text,Approved immutable request version
+LifecycleTasks,TaskKey,Text,Unique request and step key
+LifecycleTasks,RequestId,Text,Parent request
+LifecycleTasks,Task,Text,Approved task label
+LifecycleTasks,Owner,Person,Responsible staff
+LifecycleTasks,DueUtc,DateTime,Due date
+LifecycleTasks,Status,Choice,Pending InProgress Blocked Complete
+LifecycleTasks,EvidenceReference,Text,Restricted evidence link
+LifecycleAudit,EventId,Text,Unique event ID
+LifecycleAudit,RequestId,Text,Parent request
+LifecycleAudit,EventUtc,DateTime,Timestamp
+LifecycleAudit,Action,Text,Sanitized description
+LifecycleAudit,Outcome,Text,Result
